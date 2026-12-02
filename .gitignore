@@ -1,0 +1,10 @@
+# Ignore everything except the files the deployed app needs
+/*
+!/.gitignore
+!/app.py
+!/features.py
+!/train.py
+!/requirements.txt
+!/artifacts/
+.DS_Store
+__pycache__/
